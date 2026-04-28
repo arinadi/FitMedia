@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="fitmedia_output" path="fitmedia/output/" />
+    <cache-path name="fitmedia_input" path="fitmedia/input/" />
+</paths>
